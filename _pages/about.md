@@ -28,15 +28,15 @@ Here is my [CV](/files/YANGPEI_cv.pdf).
  
 - *Grasp the Large, but Why Not Let the Small Go: SOE Reform Inefficiency in China* (joint with [Qun Bao](https://economics.nankai.edu.cn/2019/0928/c16878a207512/page.htm) and [Wei Jin](https://weijinsite.github.io/)).  Draft upon request. 
 
-- *Land Allocation and the Carbon Consequences of Biofuel Expansion* (joint with Steven Berry, Chenfei Qu, Anton C. Yang, and Da Zhang)
+- *Land Allocation and the Carbon Consequences of Biofuel Expansion* 
 
--  *Trade Diversion beyond IIA* (joint with  Anton C. Yang and Da Zhang)
+-  *Trade Diversion beyond IIA* (joint with  Anton C. Yang and Da Zhang) 
 
 ### Selected Working Papers
 
 - *Internal Trade and Optimal External Tariff* **(Primary ongoing project)** (joint with [Kei-Mu Yi](https://sites.google.com/site/yikeimu2/home) and Yuta Watabe).
 
-- *Deep Waters* **(Primary ongoing project)** (joint with Costas Arkolakis, José-Antonio Espín-Sánchez, and Anton C. Yang).
+- *Deep Waters* **(Primary ongoing project)**
  
 - *Demographics, Trade, and Growth* (**Job Market Paper**, [Old Draft](https://ypei1.github.io/files/ssrn-5047970.pdf); later substantially extended in collaboration with [Wei Jin](https://weijinsite.github.io/) to endogenize the selection of workers into R&D across age groups, [New Draft](https://ypei1.github.io/files/dtg_2.pdf) ).  
 
@@ -104,9 +104,9 @@ redirect_from:
   - /markdown.html
 ### Other Working Papers
 - *How Data Elements Empower Firm Exports* (in Chinese; joint with [Wei Jin](https://weijinsite.github.io/), [Bin Yan](https://economics.nankai.edu.cn/2019/1006/c16878a208355/page.htm), and Yunkai Wang).  Submitted. [Draft](https://www.dropbox.com/scl/fi/aqvs5qneh086w88ajxqbs/1011.pdf?rlkey=tkthk0c07t0ra3creeyxpx520&dl=0).
-  
+   (joint with Costas Arkolakis, José-Antonio Espín-Sánchez, and Anton C. Yang).
 - *AI Knowledge Spillovers, R&D Resource Allocation, and Economic Growth in China: A Quantitative Multi-Country, Multi-Sector Trade Analysis* (in Chinese; joint with [Wei Jin](https://weijinsite.github.io/), Lingyi Li, and [Bin Sheng](http://en.economics.nankai.edu.cn/2021/1129/c16714a417856/page.htm)).  [Draft](https://ypei1.github.io/files/CEQ_manuscript.pdf).
-  
+  (joint with Steven Berry, Chenfei Qu, Anton C. Yang, and Da Zhang)
 
 - *Domestic Market Segmentation and Spatial Income Inequality* (joint with [Jun Nie](https://www.junnie27.com/)). [Draft](https://ypei1.github.io/files/draft_new.pdf).
 
