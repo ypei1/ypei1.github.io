@@ -26,7 +26,7 @@ Here is my [CV](/files/YANGPEI_cv.pdf).
 
 ### Papers Prepared for Submission
  
-- *Grasp the Large, but Why Not Let the Small Go: SOE Reform Inefficiency in China* (joint with [Qun Bao](https://economics.nankai.edu.cn/2019/0928/c16878a207512/page.htm) and [Wei Jin](https://weijinsite.github.io/)).  Draft upon request. 
+- *Grasp the Large, but Why Not Let the Small Go: SOE Reform Inefficiency in China*.  Draft upon request. 
 
 - *Land Allocation and the Carbon Consequences of Biofuel Expansion* 
 
