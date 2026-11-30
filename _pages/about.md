@@ -38,7 +38,7 @@ Here is my [CV](/files/YANGPEI_cv.pdf).
 
 - *Deep Waters* **(Primary ongoing project)**
  
-- *Demographics, Trade, and Growth* (**Job Market Paper, Single-authored**). [Original Draft](https://ypei1.github.io/files/ssrn-5047970.pdf)
+- *Demographics, Trade, and Growth* (**Job Market Paper**). [Original Draft](https://ypei1.github.io/files/ssrn-5047970.pdf)
   - Extended version with [Wei Jin](https://weijinsite.github.io/), endogenizing the selection of workers into R&D across age groups. [New Draft](https://ypei1.github.io/files/dtg_2.pdf)
 
 - *Optimal Mix of Trade and Migration Policies (joint with [Eugene Oue](https://sites.google.com/view/eugeneoue/) and Zongyue Liu).*
