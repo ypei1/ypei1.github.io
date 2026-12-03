@@ -1,4 +1,5 @@
 ---
+permalink: /
 title: " "
 excerpt: " "
 author_profile: true
@@ -23,10 +24,11 @@ Here is my [CV](/files/YANGPEI_cv.pdf).
   
 - *Grasp the Large, but Why Not Let the Small Go: SOE Reform Inefficiency in China*.  Draft upon request.
   
--  *Trade Diversion beyond IIA*.  Draft upon request.
+
 
 ### Papers Prepared for Submission
- 
+
+-  *Trade Diversion beyond IIA*.  Draft upon request.
 
 - *Land Allocation and the Carbon Consequences of Biofuel Expansion* 
 
@@ -35,6 +37,7 @@ Here is my [CV](/files/YANGPEI_cv.pdf).
 
 - *Internal Trade and Optimal External Tariff* **(Primary ongoing project)** (joint with [Kei-Mu Yi](https://sites.google.com/site/yikeimu2/home) and Yuta Watabe).
 
+- *Deep Waters* **(Primary ongoing project)** 
  
 - *Demographics, Trade, and Growth* (**Job Market Paper**). [Original Draft](https://ypei1.github.io/files/ssrn-5047970.pdf)
   - Extended version with [Wei Jin](https://weijinsite.github.io/), endogenizing the selection of workers into R&D across age groups. [New Draft](https://ypei1.github.io/files/dtg_2.pdf)
