@@ -1,4 +1,4 @@
----
+<img width="1635" height="903" alt="image" src="https://github.com/user-attachments/assets/e22614cd-5e82-443b-8ac4-059e6bafb818" />---
 permalink: /
 title: " "
 excerpt: " "
@@ -36,7 +36,6 @@ Here is my [CV](/files/YANGPEI_cv.pdf).
 
 - *Internal Trade and Optimal External Tariff* **(Primary ongoing project)** (joint with [Kei-Mu Yi](https://sites.google.com/site/yikeimu2/home) and Yuta Watabe).
 
-- *Deep Waters* **(Primary ongoing project)**  (joint with Costas Arkolakis).
  
 - *Demographics, Trade, and Growth* (**Job Market Paper**). [Original Draft](https://ypei1.github.io/files/ssrn-5047970.pdf)
   - Extended version with [Wei Jin](https://weijinsite.github.io/), endogenizing the selection of workers into R&D across age groups. [New Draft](https://ypei1.github.io/files/dtg_2.pdf)
@@ -102,7 +101,7 @@ title: "Markdown"
 author_profile: true
 redirect_from:
   - /md/
-  - /markdown.html
+  - /markdown.html - *Deep Waters* **(Primary ongoing project)**  (joint with Costas Arkolakis).
 ### Other Working Papers
 - *How Data Elements Empower Firm Exports* (in Chinese; joint with [Wei Jin](https://weijinsite.github.io/), [Bin Yan](https://economics.nankai.edu.cn/2019/1006/c16878a208355/page.htm), and Yunkai Wang).  Submitted. [Draft](https://www.dropbox.com/scl/fi/aqvs5qneh086w88ajxqbs/1011.pdf?rlkey=tkthk0c07t0ra3creeyxpx520&dl=0).
    (joint with Costas Arkolakis, José-Antonio Espín-Sánchez, and Anton C. Yang).
