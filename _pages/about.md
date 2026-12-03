@@ -30,14 +30,14 @@ Here is my [CV](/files/YANGPEI_cv.pdf).
 
 -  *Trade Diversion beyond IIA*.  Draft upon request.
 
-- *Land Allocation and the Carbon Consequences of Biofuel Expansion* 
+- *Land Allocation and the Carbon Consequences of Biofuel Expansion*.  Draft upon request.
+
 
 
 ### Selected Working Papers
 
 - *Internal Trade and Optimal External Tariff* **(Primary ongoing project)** (joint with [Kei-Mu Yi](https://sites.google.com/site/yikeimu2/home) and Yuta Watabe).
 
-- *Deep Waters* **(Primary ongoing project)** 
  
 - *Demographics, Trade, and Growth* (**Job Market Paper**). [Original Draft](https://ypei1.github.io/files/ssrn-5047970.pdf)
   - Extended version with [Wei Jin](https://weijinsite.github.io/), endogenizing the selection of workers into R&D across age groups. [New Draft](https://ypei1.github.io/files/dtg_2.pdf)
@@ -102,7 +102,7 @@ permalink: /markdown/
 title: "Markdown"
 author_profile: true
 redirect_from:
-  - /md/
+  - /md/- *Deep Waters* **(Primary ongoing project)** 
   - /markdown.html - *Deep Waters* **(Primary ongoing project)**  (joint with Costas Arkolakis).
 ### Other Working Papers
 - *How Data Elements Empower Firm Exports* (in Chinese; joint with [Wei Jin](https://weijinsite.github.io/), [Bin Yan](https://economics.nankai.edu.cn/2019/1006/c16878a208355/page.htm), and Yunkai Wang).  Submitted. [Draft](https://www.dropbox.com/scl/fi/aqvs5qneh086w88ajxqbs/1011.pdf?rlkey=tkthk0c07t0ra3creeyxpx520&dl=0).
