@@ -1,5 +1,4 @@
-<img width="1635" height="903" alt="image" src="https://github.com/user-attachments/assets/e22614cd-5e82-443b-8ac4-059e6bafb818" />---
-permalink: /
+
 title: " "
 excerpt: " "
 author_profile: true
