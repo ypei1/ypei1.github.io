@@ -20,7 +20,7 @@ Here is my [CV](/files/YANGPEI_cv.pdf).
 
 - *The Decline in China’s Trade Share of GDP: A Structural Accounting*.  Revise and Resubmit at the *European Economic Review*. [Draft](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6153372).
 
-- *Beyond Tariffs: The Trade and Welfare Effects of APEC* (joint with Chenxin Jin, [Wei Jin](https://weijinsite.github.io/), [Bin Sheng](http://en.economics.nankai.edu.cn/2021/1129/c16714a417856/page.htm), and Heng Zhang). [Draft](https://ypei1.github.io/files/pdf/APEC.pdf).
+- *Beyond Tariffs: The Trade and Welfare Effects of APEC* (joint with Chenxin Jin, [Wei Jin](https://weijinsite.github.io/), Bin Sheng, and Heng Zhang). [Draft](https://ypei1.github.io/files/pdf/APEC.pdf).
   
 - *Grasp the Large, but Why Not Let the Small Go: SOE Reform Inefficiency in China*.  Draft upon request.
   
@@ -42,7 +42,7 @@ Here is my [CV](/files/YANGPEI_cv.pdf).
 - *Demographics, Trade, and Growth* (**Job Market Paper**). [Original Draft](https://ypei1.github.io/files/ssrn-5047970.pdf)
   - Extended version with [Wei Jin](https://weijinsite.github.io/), endogenizing the selection of workers into R&D across age groups. [New Draft](https://ypei1.github.io/files/dtg_2.pdf)
 
-- *Optimal Mix of Trade and Migration Policies (joint with [Eugene Oue](https://sites.google.com/view/eugeneoue/) and Zongyue Liu).*
+- *Optimal Mix of Trade and Migration Policies (joint with [Eugene Oue](https://sites.google.com/view/eugeneoue/) and [Zongyue Liu](https://www.polyu.edu.hk/af/people/research-students/mr-zongyue-liu/?sc_lang=en)).*
 
 
 ### Research Projects
