@@ -28,9 +28,9 @@ Here is my [CV](/files/YANGPEI_cv.pdf).
 
 ### Papers Prepared for Submission
 
-- *Trade Diversion beyond IIA*.  Draft upon request.
+- *Trade Diversion beyond IIA*. (coauthors to be announced).  Draft upon request.
 
-- *Land Allocation and the Carbon Consequences of Biofuel Expansion*.  Draft upon request.
+- *Land Allocation and the Carbon Consequences of Biofuel Expansion*. (coauthors to be announced). Draft upon request.
 
 
 
