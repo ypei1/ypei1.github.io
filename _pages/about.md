@@ -36,10 +36,10 @@ Here is my [CV](/files/YANGPEI_cv.pdf).
 
 ### Selected Working Papers
 
+- *Deep Waters* **(Primary ongoing project)** (coauthors to be announced). Draft soon !!!
+
 - *Internal Trade and Optimal External Tariff* **(Primary ongoing project)** (joint with [Kei-Mu Yi](https://sites.google.com/site/yikeimu2/home) and Yuta Watabe).
   
-- *Deep Waters* **(Primary ongoing project)** (joint with Costas Arkolakis, José-Antonio Espín-Sánchez, and Anton C. Yang). 
-
 - *Demographics, Trade, and Growth* (**Job Market Paper**). [Original Draft](https://ypei1.github.io/files/ssrn-5047970.pdf)
   - Extended version with [Wei Jin](https://weijinsite.github.io/), endogenizing the selection of workers into R&D across age groups. [New Draft](https://ypei1.github.io/files/dtg_2.pdf)
 
